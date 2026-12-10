@@ -14,7 +14,7 @@ x install claurst
 
 ## Code insight
 
-Total: **155,641** lines of code across **349** files in the top 5 languages.
+Total: **155,643** lines of code across **349** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -33,27 +33,27 @@ Total: **155,641** lines of code across **349** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.1` (2026-10-26)
-- **Last commit**: 2026-11-22
+- **Last commit**: 2026-12-10
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 10,363 · **Forks**: 7,617 · **Open issues**: 202 · **Contributors**: 35
+- **Stars**: 10,363 · **Forks**: 7,616 · **Open issues**: 202 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 216 · **Open PRs**: 5 · **Closed issues**: 178 · **Open issues**: 24 · **Commits**: 996
+- **Releases**: 13 · **Merged PRs**: 216 · **Open PRs**: 7 · **Closed issues**: 178 · **Open issues**: 24 · **Commits**: 997
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 1 | 3 | 0 | 2 | 1 |
-| last60d | 2026-10-10 | 3 | 56 | 5 | 26 | 19 | 265 |
-| 90d | 2026-09-10 | 3 | 61 | 5 | 30 | 19 | 279 |
-| last180d | 2026-06-12 | 5 | 166 | 5 | 95 | 20 | 571 |
-| 360d | 2025-12-14 | 13 | 216 | 5 | 178 | 24 | 781 |
-| last720d | 2024-12-19 | 13 | 216 | 5 | 178 | 24 | 996 |
+| 30d | 2026-11-10 | 0 | 1 | 5 | 0 | 2 | 2 |
+| last60d | 2026-10-11 | 3 | 56 | 7 | 26 | 19 | 266 |
+| 90d | 2026-09-11 | 3 | 61 | 7 | 30 | 19 | 280 |
+| last180d | 2026-06-13 | 5 | 166 | 7 | 93 | 20 | 572 |
+| 360d | 2025-12-15 | 13 | 216 | 7 | 178 | 24 | 782 |
+| last720d | 2024-12-20 | 13 | 216 | 7 | 178 | 24 | 997 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for claurst lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:27:11Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:33:18Z._
