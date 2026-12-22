@@ -38,22 +38,22 @@ Total: **155,643** lines of code across **349** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 10,377 · **Forks**: 7,607 · **Open issues**: 210 · **Contributors**: 35
+- **Stars**: 10,379 · **Forks**: 7,605 · **Open issues**: 210 · **Contributors**: 34
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 216 · **Open PRs**: 15 · **Closed issues**: 178 · **Open issues**: 32 · **Commits**: 998
+- **Releases**: 13 · **Merged PRs**: 214 · **Open PRs**: 15 · **Closed issues**: 178 · **Open issues**: 32 · **Commits**: 998
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 13 | 0 | 10 | 2 |
-| last60d | 2026-10-22 | 1 | 10 | 15 | 0 | 10 | 3 |
-| 90d | 2026-09-22 | 3 | 60 | 15 | 29 | 27 | 274 |
-| last180d | 2026-06-24 | 5 | 164 | 15 | 88 | 28 | 549 |
-| 360d | 2025-12-26 | 13 | 216 | 15 | 178 | 32 | 783 |
-| last720d | 2024-12-31 | 13 | 216 | 15 | 178 | 32 | 998 |
+| 30d | 2026-11-22 | 0 | 0 | 13 | 0 | 10 | 2 |
+| last60d | 2026-10-23 | 1 | 8 | 15 | 0 | 10 | 3 |
+| 90d | 2026-09-23 | 3 | 58 | 15 | 29 | 27 | 274 |
+| last180d | 2026-06-25 | 5 | 162 | 15 | 88 | 28 | 549 |
+| 360d | 2025-12-27 | 13 | 214 | 15 | 178 | 32 | 783 |
+| last720d | 2025-01-01 | 13 | 214 | 15 | 178 | 32 | 998 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for claurst lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:37:05Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:45:37Z._
