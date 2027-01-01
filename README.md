@@ -33,27 +33,27 @@ Total: **155,643** lines of code across **349** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.1` (2026-10-26)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-31
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 10,384 · **Forks**: 7,588 · **Open issues**: 210 · **Contributors**: 34
+- **Stars**: 10,385 · **Forks**: 7,586 · **Open issues**: 210 · **Contributors**: 34
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 214 · **Open PRs**: 15 · **Closed issues**: 178 · **Open issues**: 32 · **Commits**: 998
+- **Releases**: 13 · **Merged PRs**: 214 · **Open PRs**: 15 · **Closed issues**: 178 · **Open issues**: 32 · **Commits**: 999
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 11 | 0 | 8 | 2 |
-| last60d | 2026-11-01 | 0 | 0 | 15 | 0 | 10 | 2 |
-| 90d | 2026-10-02 | 3 | 54 | 15 | 27 | 27 | 272 |
-| last180d | 2026-07-04 | 4 | 151 | 15 | 82 | 28 | 527 |
-| 360d | 2026-01-05 | 13 | 214 | 15 | 178 | 32 | 781 |
-| last720d | 2025-01-10 | 13 | 214 | 15 | 178 | 32 | 998 |
+| 30d | 2026-12-02 | 0 | 0 | 10 | 0 | 8 | 3 |
+| last60d | 2026-11-02 | 0 | 0 | 15 | 0 | 10 | 3 |
+| 90d | 2026-10-03 | 3 | 54 | 15 | 27 | 27 | 273 |
+| last180d | 2026-07-05 | 4 | 151 | 15 | 81 | 28 | 528 |
+| 360d | 2026-01-06 | 13 | 214 | 15 | 178 | 32 | 782 |
+| last720d | 2025-01-11 | 13 | 214 | 15 | 178 | 32 | 999 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for claurst lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:16:58Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:50:46Z._
